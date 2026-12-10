@@ -2,6 +2,10 @@
 
 **TripMate AI** is an end-to-end multi-agent AI travel planning web application built with **LangGraph**, **FastAPI**, **Groq**, **PostgreSQL**, and **local custom Python tools**. It takes a natural-language travel request, fetches live flight information and hotel recommendations through custom local tools in `tools/`, builds a budget-aware day-by-day itinerary, and delivers a formatted travel plan with one-click copy and PDF download.
 
+### 🌐 Live Demo
+
+- **Hosted App (Render)**: [https://tripmate-ai-a-multi-agent-travel-planner-b4pv.onrender.com/](https://tripmate-ai-a-multi-agent-travel-planner-b4pv.onrender.com/)
+
 ---
 
 ## ✨ Key Features
