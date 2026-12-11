@@ -1,10 +1,23 @@
 # ✈️ TripMate AI — Multi-Agent Travel Planner with LangGraph & Local Custom Tools
 
-**TripMate AI** is an end-to-end multi-agent AI travel planning web application built with **LangGraph**, **FastAPI**, **Groq**, **PostgreSQL**, and **local custom Python tools**. It takes a natural-language travel request, fetches live flight information and hotel recommendations through custom local tools in `tools/`, builds a budget-aware day-by-day itinerary, and delivers a formatted travel plan with one-click copy and PDF download.
+[![Live Demo (Part 3)](https://img.shields.io/badge/Live%20Demo-Part%203%20%28Latest%29-brightgreen?style=for-the-badge)](https://tripmate-ai-a-multi-agent-travel-planner-g65z.onrender.com)
+[![Part 1 Live Demo](https://img.shields.io/badge/Part%201%20Demo-Render-blue?style=for-the-badge)](https://tripmate-ai-a-multi-agent-travel-planner-b4pv.onrender.com)
 
-### 🌐 Live Demo
+**TripMate AI** is an end-to-end multi-agent AI travel planning web application built with **LangGraph**, **FastAPI**, **Groq**, **PostgreSQL**, and **local custom Python tools** (Part 1 of the 3-part TripMate AI series). It takes a natural-language travel request, fetches live flight information and hotel recommendations through custom local tools in `tools/`, builds a budget-aware day-by-day itinerary, and delivers a formatted travel plan with one-click copy and PDF download.
 
-- **Hosted App (Render)**: [https://tripmate-ai-a-multi-agent-travel-planner-b4pv.onrender.com/](https://tripmate-ai-a-multi-agent-travel-planner-b4pv.onrender.com/)
+> **Latest Live Demo (Part 3):** [https://tripmate-ai-a-multi-agent-travel-planner-g65z.onrender.com](https://tripmate-ai-a-multi-agent-travel-planner-g65z.onrender.com)
+
+---
+
+## 🚀 Project Evolution & Live Deployments
+
+TripMate AI was built iteratively across three progressive architectures, evolving from a sequential baseline with local custom Python tools into an MCP-integrated, guarded, supervisor-routed system with Human-in-the-Loop (HITL) review:
+
+| Stage | Architecture & Focus | GitHub Repository | Live Demo |
+| :--- | :--- | :--- | :--- |
+| **Part 1 — Sequential Multi-Agent Baseline (Local Custom Tools)** *(This Repo)* | Baseline sequential LangGraph workflow using local custom Python tool functions, FastAPI backend, and PostgreSQL state persistence (`public` schema). | [TripMate-AI-A-Multi-Agent-Travel-Planner-with-LangGraph-Local-custom-tools](https://github.com/Ujjawal07msd/TripMate-AI-A-Multi-Agent-Travel-Planner-with-LangGraph-Local-custom-tools) | [Live Demo](https://tripmate-ai-a-multi-agent-travel-planner-b4pv.onrender.com) |
+| **Part 2 — Model Context Protocol (MCP) Integration** | Replaced static local helpers with standardized MCP servers (`MultiServerMCPClient`) across remote Streamable HTTP (`Tavily`), `uvx` stdio (`AviationStack`), and custom `FastMCP` stdio (`OpenWeather`), with PostgreSQL schema isolation (`part2_mcp`). | [TripMate-AI-A-Multi-Agent-Travel-Planner-with-LangGraph-Mcp](https://github.com/Ujjawal07msd/TripMate-AI-A-Multi-Agent-Travel-Planner-with-LangGraph-Mcp) | [Live Demo](https://tripmate-ai-a-multi-agent-travel-planner-cxfz.onrender.com) |
+| **Part 3 — Dynamic Supervisor, Input Guardrails, Budget Agent & HITL** | Added model-based input guardrails, dynamic intent-driven supervisor routing with structured constraint extraction, a dedicated budget analysis agent, resumable HITL draft review/feedback (`interrupt()` and `Command(resume=...)`), and PostgreSQL schema isolation (`part3_hitl`). | [TripMate-AI-A-Multi-Agent-Travel-Planner-with-LangGraph-Mcp--Supervisor-HITL-Guardrails](https://github.com/Ujjawal07msd/TripMate-AI-A-Multi-Agent-Travel-Planner-with-LangGraph-Mcp--Supervisor-HITL-Guardrails) | [Live Demo](https://tripmate-ai-a-multi-agent-travel-planner-g65z.onrender.com) |
 
 ---
 
